@@ -52,7 +52,7 @@ const Programs = () => {
             programs.map((prog, i) => (
               <div
                 key={prog.id}
-                id={prog.id.toString()}
+                id={prog.category?.toLowerCase().replace(/\s+/g, '-')}
                 className={`flex flex-col lg:flex-row gap-12 items-center scroll-mt-32 ${i % 2 === 1 ? "lg:flex-row-reverse" : ""}`}
               >
                 <div className="flex-1">

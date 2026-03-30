@@ -48,7 +48,7 @@ const Login = () => {
               <Input
                 id="email"
                 type="email"
-                placeholder="admin@heritageafrica.org"
+                placeholder="admin@cafheritageorg.africa"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required

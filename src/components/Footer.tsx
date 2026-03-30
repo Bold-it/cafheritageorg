@@ -52,8 +52,8 @@ const Footer = () => (
           <h4 className="font-display font-semibold text-primary-foreground mb-4">Support Us</h4>
           <ul className="space-y-2.5 text-sm">
             <li><Link to="/donate" className="hover:text-gold transition-colors">Make a Donation</Link></li>
-            <li><a href="#" className="hover:text-gold transition-colors">Volunteer</a></li>
-            <li><a href="#" className="hover:text-gold transition-colors">Partner With Us</a></li>
+            <li><Link to="/volunteer" className="hover:text-gold transition-colors">Volunteer</Link></li>
+            <li><Link to="/contact" className="hover:text-gold transition-colors">Partner With Us</Link></li>
           </ul>
         </div>
       </div>

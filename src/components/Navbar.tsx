@@ -40,7 +40,7 @@ const Navbar = () => {
       {/* Top bar */}
       <div className="bg-green-dark">
         <div className="container mx-auto px-6 flex items-center justify-between h-9 text-xs text-primary-foreground/80">
-          <span>📧 info@heritageafrica.org | 📞 +233 30 123 4567</span>
+          <span>📧 info@cafheritageorg.africa | 📞 +233 30 123 4567</span>
           <div className="hidden sm:flex gap-4">
             <Link to="/donate" className="text-gold hover:underline font-medium">Donate</Link>
           </div>

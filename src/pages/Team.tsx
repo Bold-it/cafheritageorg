@@ -72,21 +72,33 @@ const Team = () => {
                 </p>
               </div>
 
-              <div className="grid md:grid-cols-3 gap-12">
+              <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
                 {team.map((member) => (
-                  <div key={member.id} className="group text-center">
-                    <div className="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-secondary shadow-lg group-hover:scale-105 transition-transform duration-500">
+                  <div key={member.id} className="group bg-card rounded-2xl border border-border/50 shadow-sm overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-500">
+                    {/* Image fills the top of the card fully */}
+                    <div className="relative h-72 w-full overflow-hidden bg-muted">
                       {member.image_url ? (
-                        <img src={member.image_url} alt={member.name} className="w-full h-full object-cover" />
+                        <img
+                          src={member.image_url}
+                          alt={member.name}
+                          className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                        />
                       ) : (
-                        <div className="w-full h-full bg-green-pale/20 flex items-center justify-center text-3xl font-bold text-primary">
+                        <div className="w-full h-full bg-green-pale/20 flex items-center justify-center text-5xl font-bold text-primary">
                           {member.name[0]}
                         </div>
                       )}
+                      {/* Gradient overlay at the bottom */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-card/80 via-transparent to-transparent" />
                     </div>
-                    <h3 className="text-xl font-display font-bold text-foreground">{member.name}</h3>
-                    <p className="text-primary font-medium mb-4">{member.role}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{member.bio}</p>
+                    {/* Info */}
+                    <div className="p-6 text-center">
+                      <h3 className="text-xl font-display font-bold text-foreground">{member.name}</h3>
+                      <p className="text-primary font-medium mt-1 mb-3">{member.role}</p>
+                      {member.bio && (
+                        <p className="text-muted-foreground text-sm leading-relaxed">{member.bio}</p>
+                      )}
+                    </div>
                   </div>
                 ))}
                 {team.length === 0 && <p className="text-center py-10 text-muted-foreground col-span-full italic">Team spotlight coming soon...</p>}

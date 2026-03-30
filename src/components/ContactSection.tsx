@@ -60,7 +60,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground">Email</h4>
-                <p className="text-sm text-muted-foreground mt-1">info@heritageafrica.org</p>
+                <p className="text-sm text-muted-foreground mt-1">info@cafheritageorg.africa</p>
               </div>
             </div>
           </div>

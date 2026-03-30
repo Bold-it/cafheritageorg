@@ -260,7 +260,7 @@ const Donate = () => {
                           
                           <div className="text-center">
                             <p className="text-xs text-muted-foreground px-4">
-                              After making a transfer, please email your receipt to <span className="font-semibold text-primary">donations@heritageafrica.org</span> so we can acknowledge your gift.
+                              After making a transfer, please email your receipt to <span className="font-semibold text-primary">donations@cafheritageorg.africa</span> so we can acknowledge your gift.
                             </p>
                           </div>
                         </TabsContent>
